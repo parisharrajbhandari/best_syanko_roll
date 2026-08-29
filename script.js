@@ -1,4 +1,68 @@
 const menuData = {
+    "ALL":{
+        "Chicken Katti Rolls": [
+            { name: "Chicken", price: 230 },
+            { name: "Egg Chicken", price: 250 },
+            { name: "Veg Chicken", price: 250 },
+            { name: "DB Egg Chicken", price: 270 },
+            { name: "Egg Veg Chicken", price: 260 },
+            { name: "DB Chicken", price: 280 },
+            { name: "Egg DB Chicken", price: 300 },
+            { name: "DB Egg DB Chicken", price: 320 }
+        ],
+        "Paneer Katti Rolls": [
+            { name: "Paneer", price: 230 },
+            { name: "Egg Paneer", price: 250 },
+            { name: "DB Veg DB Paneer", price: 300 },
+            { name: "DB Paneer", price: 280 },
+            { name: "DB Egg Paneer", price: 270 },
+            { name: "Egg DB Paneer", price: 300 },
+            { name: "Egg Veg Paneer", price: 270 },
+            { name: "DB Egg DB Paneer", price: 320 }
+        ],
+        "Veg Katti Rolls": [
+            { name: "Veg", price: 160 },
+            { name: "DB Veg", price: 170 },
+            { name: "Veg Paneer", price: 240 },
+            { name: "DB Veg Paneer", price: 250 },
+            { name: "Veg DB Paneer", price: 280 },
+            { name: "DB Veg DB Paneer", price: 290 }
+        ],
+        "Egg Katti Rolls": [
+            { name: "Egg", price: 150 },
+            { name: "DB Egg", price: 170 },
+            { name: "Egg Veg", price: 180 },
+            { name: "Egg DB Veg", price: 190 },
+            { name: "DB Egg Veg", price: 200 },
+            { name: "DB Egg DB Veg", price: 220 }
+        ],
+        "Chillies": [
+            { name: "Chips", price: 180 },
+            { name: "Chicken", price: 270 },
+            { name: "Paneer", price: 280 },
+            { name: "Mushroom", price: 300 }
+        ],"Chowmein": [
+            { name: "Veg", price: 140 },
+            { name: "Egg", price: 150 },
+            { name: "Chicken", price: 180 },
+            { name: "Mix", price: 250 }
+        ], "Burgers": [
+            { name: "Chicken with Fries", price: 210 },
+            { name: "Chicken Cheese with Fries", price: 230 }
+        ],
+        "Chicken Momo": [
+            { name: "Steam", price: 150 },
+            { name: "Fried", price: 150 },
+            { name: "Chopsey 'C'", price: 200 },
+            { name: "Hot", price: 180 }
+        ],
+        "Sticks & Fried": [
+            { name: "Sausage", price: 50 },
+            { name: "French Fries", price: 150 },
+            { name: "Wings (per piece)", price: 100 },
+            { name: "Spiral Potato", price: 50 }
+        ]
+    },
     "Katti Rolls": {
         "Chicken Katti Rolls": [
             { name: "Chicken", price: 230 },
