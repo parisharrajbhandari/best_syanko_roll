@@ -1,0 +1,275 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+    --bg-base: #0f0f11;
+    --bg-surface: #18181b;
+    --bg-card: #202024;
+    --bg-card-hover: #27272a;
+    --text-primary: #f4f4f5;
+    --text-secondary: #94a3b8;
+    --accent-primary: #f97316;
+    --accent-glow: rgba(249, 115, 22, 0.15);
+    --divider: #27272a;
+    --font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --spacing-xs: 6px;
+    --spacing-sm: 12px;
+    --spacing-md: 18px;
+    --spacing-lg: 24px;
+    --border-radius-sm: 12px;
+    --border-radius-md: 16px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: #050507;
+    color: var(--text-primary);
+    display: flex;
+    justify-content: center;
+    line-height: 1.6;
+}
+
+#app {
+    width: 100%;
+    max-width: 480px;
+    background-color: var(--bg-base);
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    background-color: rgba(24, 24, 27, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    z-index: 100;
+    padding: var(--spacing-md);
+    border-bottom: 1px solid var(--divider);
+}
+
+h1 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: var(--spacing-md);
+    letter-spacing: -0.3px;
+    color: #ffffff;
+}
+
+.special-banner {
+    background: linear-gradient(135deg, #ea580c 0%, #c2410c 100%);
+    border-radius: var(--border-radius-md);
+    padding: 14px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 8px 20px -4px rgba(234, 88, 12, 0.25);
+    margin-bottom: var(--spacing-md);
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.special-banner strong {
+    background: rgba(0, 0, 0, 0.2);
+    padding: 4px 10px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    letter-spacing: -0.2px;
+}
+
+.special-banner-text h3 {
+    font-size: 0.95rem;
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+.special-banner-text p {
+    font-size: 0.8rem;
+    opacity: 0.85;
+}
+
+.search-container {
+    position: relative;
+    margin-bottom: var(--spacing-md);
+}
+
+.search-container input {
+    width: 100%;
+    padding: 12px 16px 12px 42px;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--divider);
+    border-radius: var(--border-radius-sm);
+    color: var(--text-primary);
+    font-size: 0.95rem;
+    outline: none;
+    transition: all 0.25s ease;
+}
+
+.search-container input:focus {
+    border-color: var(--accent-primary);
+    background-color: var(--bg-card);
+    box-shadow: 0 0 0 3px var(--accent-glow);
+}
+
+.search-icon {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+nav {
+    display: flex;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    gap: 8px;
+    padding-bottom: 2px;
+}
+
+nav::-webkit-scrollbar {
+    display: none;
+}
+
+.tab {
+    padding: 8px 16px;
+    background-color: var(--bg-surface);
+    border-radius: 100px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    white-space: nowrap;
+    cursor: pointer;
+    border: 1px solid var(--divider);
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.tab:hover {
+    color: var(--text-primary);
+    border-color: #3f3f46;
+}
+
+.tab.active {
+    background-color: var(--text-primary);
+    color: #09090b;
+    border-color: var(--text-primary);
+    box-shadow: 0 4px 12px rgba(255, 255, 255, 0.1);
+}
+
+main {
+    flex: 1;
+    padding: var(--spacing-md);
+    padding-bottom: 140px;
+    overflow-y: auto;
+}
+
+.category-section {
+    margin-bottom: var(--spacing-lg);
+}
+
+.sub-heading {
+    font-size: 0.95rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: var(--accent-primary);
+    margin-bottom: var(--spacing-sm);
+    padding-bottom: 4px;
+}
+
+/* Transformed into aesthetic touch cards */
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--bg-card);
+    padding: 14px 16px;
+    border-radius: var(--border-radius-sm);
+    margin-bottom: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.03);
+    transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.menu-item:active {
+    transform: scale(0.98);
+    background-color: var(--bg-card-hover);
+}
+
+.item-name {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.item-price {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    background: rgba(249, 115, 22, 0.1);
+    color: #fb923c;
+    padding: 4px 10px;
+    border-radius: 8px;
+    min-width: 70px;
+    text-align: right;
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    max-width: 480px;
+    background-color: rgba(24, 24, 27, 0.9);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-top: 1px solid var(--divider);
+    padding: var(--spacing-md);
+    z-index: 100;
+    box-shadow: 0 -10px 25px rgba(0, 0, 0, 0.5);
+    text-align: center;
+}
+
+.offer-highlight {
+    color: var(--accent-primary);
+    font-weight: 700;
+    font-size: 0.8rem;
+    margin-bottom: 2px;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+}
+
+.offer-detail {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    margin-bottom: 10px;
+}
+
+.contact-info {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--bg-base);
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--divider);
+}
+
+.no-results {
+    text-align: center;
+    color: var(--text-secondary);
+    padding: 30px 0;
+    font-size: 0.9rem;
+    font-style: italic;
+}
